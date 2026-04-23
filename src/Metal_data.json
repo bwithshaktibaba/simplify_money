@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Gold",
+    "symbol": "XAU",
+    "price": "2,342.50",
+    "change": "+1.24%",
+    "type": "up",
+    "description": "24K Pure Gold"
+  },
+  {
+    "id": 2,
+    "name": "Silver",
+    "symbol": "XAG",
+    "price": "28.45",
+    "change": "-0.42%",
+    "type": "down",
+    "description": "999 Fine Silver"
+  },
+  {
+    "id": 3,
+    "name": "Platinum",
+    "symbol": "XPT",
+    "price": "965.20",
+    "change": "+0.15%",
+    "type": "up",
+    "description": "Premium Platinum"
+  },
+  {
+    "id": 4,
+    "name": "Palladium",
+    "symbol": "XPD",
+    "price": "1,012.80",
+    "change": "-1.10%",
+    "type": "down",
+    "description": "Industrial Palladium"
+  }
+]
